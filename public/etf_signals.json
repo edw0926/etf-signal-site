@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/03 16:04",
+  "updated_at": "2026/12/04 09:36",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -513,8 +513,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 6.39,
-        "latest_price": 29.02,
+        "bias": 5.91,
+        "latest_price": 28.89,
         "ma20": 27.28
       },
       "winrates": {
@@ -764,8 +764,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 5.28,
-        "latest_price": 243.7,
+        "bias": 4.98,
+        "latest_price": 243.0,
         "ma20": 231.47
       },
       "winrates": {
@@ -1015,8 +1015,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 6.06,
-        "latest_price": 9.35,
+        "bias": 5.84,
+        "latest_price": 9.33,
         "ma20": 8.82
       },
       "winrates": {
@@ -1266,8 +1266,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 5.94,
-        "latest_price": 81.35,
+        "bias": 5.74,
+        "latest_price": 81.2,
         "ma20": 76.79
       },
       "winrates": {
@@ -1517,8 +1517,8 @@
       "current": {
         "signal": "red",
         "label": "不建議",
-        "bias": -5.44,
-        "latest_price": 10.47,
+        "bias": -5.26,
+        "latest_price": 10.49,
         "ma20": 11.07
       },
       "winrates": {
