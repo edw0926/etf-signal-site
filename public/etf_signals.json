@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/14 23:01",
+  "updated_at": "2026/12/15 10:29",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -11,8 +11,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -5.71,
-        "latest_price": 87.05,
+        "bias": -7.66,
+        "latest_price": 85.25,
         "ma20": 92.32
       },
       "winrates": {
@@ -262,8 +262,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -5.68,
-        "latest_price": 195.95,
+        "bias": -7.63,
+        "latest_price": 191.9,
         "ma20": 207.75
       },
       "winrates": {
@@ -513,8 +513,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -12.14,
-        "latest_price": 22.23,
+        "bias": -15.5,
+        "latest_price": 21.38,
         "ma20": 25.3
       },
       "winrates": {
@@ -764,8 +764,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -12.55,
-        "latest_price": 186.35,
+        "bias": -16.0,
+        "latest_price": 179.0,
         "ma20": 213.1
       },
       "winrates": {
@@ -1015,8 +1015,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -12.14,
-        "latest_price": 7.17,
+        "bias": -15.7,
+        "latest_price": 6.88,
         "ma20": 8.16
       },
       "winrates": {
@@ -1266,8 +1266,8 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -12.43,
-        "latest_price": 62.1,
+        "bias": -15.82,
+        "latest_price": 59.7,
         "ma20": 70.92
       },
       "winrates": {
@@ -1515,10 +1515,10 @@
       "data_range": "2014/10 — 2026/06",
       "sample_months": 141,
       "current": {
-        "signal": "yellow",
-        "label": "中性觀望",
-        "bias": 4.7,
-        "latest_price": 11.84,
+        "signal": "green",
+        "label": "空頭機會",
+        "bias": 6.46,
+        "latest_price": 12.04,
         "ma20": 11.31
       },
       "winrates": {
@@ -1768,8 +1768,8 @@
       "current": {
         "signal": "green",
         "label": "空頭機會",
-        "bias": 5.08,
-        "latest_price": 1.18,
+        "bias": 5.97,
+        "latest_price": 1.19,
         "ma20": 1.12
       },
       "winrates": {
@@ -2017,10 +2017,10 @@
       "data_range": "2016/07 — 2026/06",
       "sample_months": 120,
       "current": {
-        "signal": "yellow",
-        "label": "中性觀望",
-        "bias": 4.45,
-        "latest_price": 1.9,
+        "signal": "green",
+        "label": "空頭機會",
+        "bias": 6.1,
+        "latest_price": 1.93,
         "ma20": 1.82
       },
       "winrates": {
