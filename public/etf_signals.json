@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 14:01",
+  "updated_at": "2026/12/18 21:13",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -11,9 +11,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -1.62,
+        "bias": -1.91,
         "latest_price": 90.0,
-        "ma20": 91.48
+        "ma20": 91.75
       },
       "winrates": {
         "30d": {
@@ -231,7 +231,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -1.67
+          "bias": -1.91
         }
       ],
       "conditional_winrates": {
@@ -262,9 +262,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -1.59,
+        "bias": -1.89,
         "latest_price": 202.55,
-        "ma20": 205.82
+        "ma20": 206.46
       },
       "winrates": {
         "30d": {
@@ -482,7 +482,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -1.78
+          "bias": -1.89
         }
       ],
       "conditional_winrates": {
@@ -513,9 +513,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -3.81,
+        "bias": -4.3,
         "latest_price": 23.79,
-        "ma20": 24.73
+        "ma20": 24.86
       },
       "winrates": {
         "30d": {
@@ -733,7 +733,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -4.01
+          "bias": -4.3
         }
       ],
       "conditional_winrates": {
@@ -764,9 +764,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -3.71,
+        "bias": -4.2,
         "latest_price": 200.05,
-        "ma20": 207.75
+        "ma20": 208.81
       },
       "winrates": {
         "30d": {
@@ -984,7 +984,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -3.83
+          "bias": -4.2
         }
       ],
       "conditional_winrates": {
@@ -1015,9 +1015,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -3.92,
+        "bias": -4.44,
         "latest_price": 7.66,
-        "ma20": 7.97
+        "ma20": 8.02
       },
       "winrates": {
         "30d": {
@@ -1235,7 +1235,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -3.67
+          "bias": -4.44
         }
       ],
       "conditional_winrates": {
@@ -1266,9 +1266,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -3.83,
+        "bias": -4.33,
         "latest_price": 66.55,
-        "ma20": 69.2
+        "ma20": 69.56
       },
       "winrates": {
         "30d": {
@@ -1486,7 +1486,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -3.76
+          "bias": -4.33
         }
       ],
       "conditional_winrates": {
@@ -1517,9 +1517,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -0.0,
+        "bias": 0.5,
         "latest_price": 11.37,
-        "ma20": 11.37
+        "ma20": 11.31
       },
       "winrates": {
         "30d": {
@@ -1737,7 +1737,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -0.18
+          "bias": 0.5
         }
       ],
       "conditional_winrates": {
@@ -1768,7 +1768,7 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.75,
+        "bias": 1.2,
         "latest_price": 1.14,
         "ma20": 1.13
       },
@@ -1988,7 +1988,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 0.75
+          "bias": 1.2
         }
       ],
       "conditional_winrates": {
@@ -2019,9 +2019,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.14,
+        "bias": 0.63,
         "latest_price": 1.83,
-        "ma20": 1.83
+        "ma20": 1.82
       },
       "winrates": {
         "30d": {
@@ -2239,7 +2239,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -0.41
+          "bias": 0.63
         }
       ],
       "conditional_winrates": {
