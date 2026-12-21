@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 21:13",
+  "updated_at": "2026/12/21 14:38",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -11,8 +11,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -1.91,
-        "latest_price": 90.0,
+        "bias": 1.52,
+        "latest_price": 93.15,
         "ma20": 91.75
       },
       "winrates": {
@@ -262,8 +262,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -1.89,
-        "latest_price": 202.55,
+        "bias": 1.62,
+        "latest_price": 209.8,
         "ma20": 206.46
       },
       "winrates": {
@@ -513,8 +513,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -4.3,
-        "latest_price": 23.79,
+        "bias": 2.61,
+        "latest_price": 25.51,
         "ma20": 24.86
       },
       "winrates": {
@@ -764,8 +764,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -4.2,
-        "latest_price": 200.05,
+        "bias": 2.32,
+        "latest_price": 213.65,
         "ma20": 208.81
       },
       "winrates": {
@@ -1015,8 +1015,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -4.44,
-        "latest_price": 7.66,
+        "bias": 2.55,
+        "latest_price": 8.22,
         "ma20": 8.02
       },
       "winrates": {
@@ -1266,8 +1266,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -4.33,
-        "latest_price": 66.55,
+        "bias": 2.43,
+        "latest_price": 71.25,
         "ma20": 69.56
       },
       "winrates": {
@@ -1517,8 +1517,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.5,
-        "latest_price": 11.37,
+        "bias": -3.12,
+        "latest_price": 10.96,
         "ma20": 11.31
       },
       "winrates": {
@@ -1768,8 +1768,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 1.2,
-        "latest_price": 1.14,
+        "bias": -3.24,
+        "latest_price": 1.09,
         "ma20": 1.13
       },
       "winrates": {
@@ -2019,8 +2019,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.63,
-        "latest_price": 1.83,
+        "bias": -3.22,
+        "latest_price": 1.76,
         "ma20": 1.82
       },
       "winrates": {
