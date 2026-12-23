@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/23 14:45",
+  "updated_at": "2026/12/23 22:13",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -11,9 +11,9 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -5.17,
+        "bias": -5.01,
         "latest_price": 87.05,
-        "ma20": 91.8
+        "ma20": 91.64
       },
       "winrates": {
         "30d": {
@@ -231,7 +231,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -1.47
+          "bias": -5.01
         }
       ],
       "conditional_winrates": {
@@ -260,11 +260,11 @@
       "data_range": "2012/07 — 2026/06",
       "sample_months": 168,
       "current": {
-        "signal": "green",
-        "label": "偏低估",
-        "bias": -5.05,
+        "signal": "yellow",
+        "label": "中性觀望",
+        "bias": -4.89,
         "latest_price": 196.15,
-        "ma20": 206.59
+        "ma20": 206.24
       },
       "winrates": {
         "30d": {
@@ -482,7 +482,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -1.47
+          "bias": -4.89
         }
       ],
       "conditional_winrates": {
@@ -494,7 +494,7 @@
         "yellow": {
           "count": 65,
           "win_rate": 78.5,
-          "median_ret": 31.6
+          "median_ret": 31.3
         },
         "red": {
           "count": 3,
@@ -513,9 +513,9 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -10.33,
+        "bias": -10.06,
         "latest_price": 22.3,
-        "ma20": 24.87
+        "ma20": 24.79
       },
       "winrates": {
         "30d": {
@@ -733,7 +733,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.85
+          "bias": -10.06
         }
       ],
       "conditional_winrates": {
@@ -764,9 +764,9 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -10.49,
+        "bias": -10.23,
         "latest_price": 186.95,
-        "ma20": 208.85
+        "ma20": 208.27
       },
       "winrates": {
         "30d": {
@@ -984,7 +984,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.92
+          "bias": -10.23
         }
       ],
       "conditional_winrates": {
@@ -1015,9 +1015,9 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -10.42,
+        "bias": -10.18,
         "latest_price": 7.19,
-        "ma20": 8.03
+        "ma20": 8.01
       },
       "winrates": {
         "30d": {
@@ -1235,7 +1235,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.95
+          "bias": -10.18
         }
       ],
       "conditional_winrates": {
@@ -1266,9 +1266,9 @@
       "current": {
         "signal": "green",
         "label": "偏低估",
-        "bias": -10.59,
+        "bias": -10.35,
         "latest_price": 62.25,
-        "ma20": 69.62
+        "ma20": 69.44
       },
       "winrates": {
         "30d": {
@@ -1486,7 +1486,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.98
+          "bias": -10.35
         }
       ],
       "conditional_winrates": {
@@ -1517,7 +1517,7 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 3.82,
+        "bias": 3.83,
         "latest_price": 11.7,
         "ma20": 11.27
       },
@@ -1737,7 +1737,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 0.01
+          "bias": 3.83
         }
       ],
       "conditional_winrates": {
@@ -1988,7 +1988,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 0.53
+          "bias": 4.09
         }
       ],
       "conditional_winrates": {
@@ -2019,7 +2019,7 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 3.81,
+        "bias": 3.84,
         "latest_price": 1.88,
         "ma20": 1.81
       },
@@ -2239,7 +2239,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -0.61
+          "bias": 3.84
         }
       ],
       "conditional_winrates": {
