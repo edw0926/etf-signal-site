@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/30 22:39",
+  "updated_at": "2026/12/31 15:33",
   "etfs": {
     "0050": {
       "ticker": "0050",
@@ -11,9 +11,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.93,
-        "latest_price": 91.5,
-        "ma20": 90.66
+        "bias": 0.63,
+        "latest_price": 90.9,
+        "ma20": 90.34
       },
       "winrates": {
         "30d": {
@@ -231,7 +231,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 0.93
+          "bias": 0.63
         }
       ],
       "conditional_winrates": {
@@ -262,9 +262,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 0.9,
-        "latest_price": 205.9,
-        "ma20": 204.07
+        "bias": 0.42,
+        "latest_price": 204.15,
+        "ma20": 203.31
       },
       "winrates": {
         "30d": {
@@ -482,7 +482,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 0.9
+          "bias": 0.42
         }
       ],
       "conditional_winrates": {
@@ -513,9 +513,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 1.9,
-        "latest_price": 24.69,
-        "ma20": 24.23
+        "bias": 0.74,
+        "latest_price": 24.22,
+        "ma20": 24.04
       },
       "winrates": {
         "30d": {
@@ -733,7 +733,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 1.9
+          "bias": 0.74
         }
       ],
       "conditional_winrates": {
@@ -764,9 +764,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 1.58,
-        "latest_price": 206.6,
-        "ma20": 203.38
+        "bias": 0.84,
+        "latest_price": 203.55,
+        "ma20": 201.86
       },
       "winrates": {
         "30d": {
@@ -984,7 +984,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 1.58
+          "bias": 0.84
         }
       ],
       "conditional_winrates": {
@@ -1015,9 +1015,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 1.45,
-        "latest_price": 7.93,
-        "ma20": 7.82
+        "bias": 0.79,
+        "latest_price": 7.82,
+        "ma20": 7.76
       },
       "winrates": {
         "30d": {
@@ -1235,7 +1235,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 1.45
+          "bias": 0.79
         }
       ],
       "conditional_winrates": {
@@ -1266,9 +1266,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": 1.56,
-        "latest_price": 68.85,
-        "ma20": 67.79
+        "bias": 0.91,
+        "latest_price": 67.9,
+        "ma20": 67.29
       },
       "winrates": {
         "30d": {
@@ -1486,7 +1486,7 @@
         },
         {
           "month": "2026/12",
-          "bias": 1.56
+          "bias": 0.91
         }
       ],
       "conditional_winrates": {
@@ -1517,9 +1517,9 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -2.24,
-        "latest_price": 11.08,
-        "ma20": 11.33
+        "bias": -1.81,
+        "latest_price": 11.15,
+        "ma20": 11.36
       },
       "winrates": {
         "30d": {
@@ -1737,7 +1737,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.24
+          "bias": -1.81
         }
       ],
       "conditional_winrates": {
@@ -1768,8 +1768,8 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -2.65,
-        "latest_price": 1.1,
+        "bias": -1.94,
+        "latest_price": 1.11,
         "ma20": 1.13
       },
       "winrates": {
@@ -1988,7 +1988,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -2.65
+          "bias": -1.94
         }
       ],
       "conditional_winrates": {
@@ -2019,7 +2019,7 @@
       "current": {
         "signal": "yellow",
         "label": "中性觀望",
-        "bias": -1.73,
+        "bias": -1.89,
         "latest_price": 1.79,
         "ma20": 1.82
       },
@@ -2239,7 +2239,7 @@
         },
         {
           "month": "2026/12",
-          "bias": -1.73
+          "bias": -1.89
         }
       ],
       "conditional_winrates": {
